@@ -12,13 +12,13 @@ public class RotateByKSteps{
 
         System.out.print("Enter no.of rotations need to be performed: ");
         int k = sc.nextInt();
-
+        k = k%size;
         for(int i=0;i<k;i++){
-            int temp = arr[0];
-            for(int j=0;j<size-1;j++){
-                arr[j] = arr[j+1];
+            int temp = arr[size-1];
+            for(int j=size-1;j>0;j--){
+                arr[j] = arr[j-1];
             }
-            arr[size-1] = temp;
+            arr[0] = temp;
         }
 
         System.out.println("Array after performing given no.of rotations is");
